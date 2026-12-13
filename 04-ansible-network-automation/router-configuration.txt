@@ -1,0 +1,24 @@
+enable
+configure terminal
+
+hostname R1
+ip domain name lab.local
+
+username labadmin privilege 15 secret REPLACE_ME
+
+crypto key generate rsa modulus 2048
+ip ssh version 2
+
+interface FastEthernet0/0
+ description Management Interface
+ ip address dhcp
+ no shutdown
+exit
+
+line vty 0 4
+ login local
+ transport input ssh
+exit
+
+end
+write memory
