@@ -1,0 +1,17 @@
+---
+- name: Cisco Router Network Verification
+  hosts: routers
+  gather_facts: false
+
+  tasks:
+    - name: Collect interface information
+      cisco.ios.ios_command:
+        commands:
+          - show ip interface brief
+          - show version
+          - show ip route
+      register: router_output
+
+    - name: Display router information
+      ansible.builtin.debug:
+        var: router_output.stdout_lines
