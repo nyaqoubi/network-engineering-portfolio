@@ -1,0 +1,7 @@
+[routers]
+R1 ansible_host=192.168.17.133
+R2 ansible_host=192.168.17.137
+
+[routers:vars]
+ansible_connection=ssh
+ansible_user=labadmin
