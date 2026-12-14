@@ -87,10 +87,6 @@ and SSH.
 This approach can reduce repetitive manual network
 administration tasks and improve operational efficiency.
 
-## Learning Reference
-
-Network for You - Ansible Network Automation Lab
-https://www.youtube.com/watch?v=p536xOcuoAQ
 
 ## Author
 
